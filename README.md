@@ -15,7 +15,7 @@ Breeze™ (.bz) — The easiest first programming language ever. Plain-English s
 ---
 
 ### 🌐 Official Website & Download
-👉 **[Visit the Breeze Website & Try Web Lite](https://workers.dev)**  
+👉 **[Visit the Breeze Website & Try Web Lite](https://breeze.programminglanguage.workers.dev)**  
 👉 **Direct Download:** Click `BreezeStudio.zip` in the file list above -> click **Download raw file**.
 
 ### ⚡ Quick Example
